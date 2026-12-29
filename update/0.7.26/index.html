@@ -6820,7 +6820,7 @@ function debugPanel(){
   const a = window.TFAccount, out = el("div",{class:"muted",role:"status",style:{fontSize:"13px",marginTop:"10px",overflowWrap:"anywhere"}});
   const act = (text, busy, f) => { const b = el("button",{class:"btn ghost sm",text,onclick:async () => { b.disabled = true; b.textContent = busy; try{ await f(); }catch(e){ toast(e.message, 5000); } b.disabled = false; b.textContent = text; }}); return b; };
   return el("div",{class:"panel",style:{marginTop:"14px"}}, el("h2",{style:{marginTop:0},text:"Troubleshooting"}),
-    el("p",{class:"muted",style:{marginTop:0},text:"Every device signed in to this account notes errors and how each video played, for a week. Titles, links and your TorBox key are left out. Friends' own accounts aren't recorded."}),
+    el("p",{class:"muted",style:{marginTop:0},text:"Every device signed in to this account notes errors and how each video played, for a week. New faults are also posted to your private GitHub, so they can be fixed quickly. Titles, links and your TorBox key are left out. Friends' own accounts aren't recorded."}),
     el("label",{style:{display:"flex",gap:"10px",alignItems:"center",cursor:"pointer"}},
       el("input",{type:"checkbox",checked:LS.raw.get("debugLog", true) !== false ? "" : null,style:{padding:0},onchange:e => { LS.raw.set("debugLog", e.target.checked); if (!e.target.checked) SCDebug.clear(); toast("Saved for all your devices"); }}), el("span",{text:"Keep a debug log"})),
     el("div",{style:{display:"flex",gap:"8px",flexWrap:"wrap",marginTop:"12px"}},

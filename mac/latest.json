@@ -1,0 +1,10 @@
+{
+  "version": "0.7.31",
+  "size": 141059520,
+  "sha256": "464fd4990cf45c60604b909afdac324a4c7716e72d1592fe30dbd93d74a16fb4",
+  "parts": [
+    "mac/SofaClub-mac-0.7.31.part0",
+    "mac/SofaClub-mac-0.7.31.part1",
+    "mac/SofaClub-mac-0.7.31.part2"
+  ]
+}

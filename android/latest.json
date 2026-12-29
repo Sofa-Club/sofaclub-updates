@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6",
-  "apk": "android/SofaClub-android-1.6.apk",
-  "sha256": "69a4934b2cb168ff20802742c1b6b857323c0f3f3380b1011492fe7da29a1fbd",
-  "notes": "New logo"
+  "versionCode": 9,
+  "versionName": "1.7",
+  "apk": "android/SofaClub-android-1.7.apk",
+  "sha256": "79d747fc0bea3b1bfbb96fe6598949fcc53438bdee023900fb3bd840a2ad0c20",
+  "notes": "Streams say whether this phone can play them"
 }

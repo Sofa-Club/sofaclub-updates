@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apk": "tv/SofaClub-tv-1.8.apk",
-  "sha256": "97f7b44fb3e01651eccc904c53fc3a98f0f2efac5cb48025f3dd510a02ca249c",
-  "notes": "New logo and a smoother remote"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apk": "tv/SofaClub-tv-1.9.apk",
+  "sha256": "050ea9aac35b0af4c1ca2ba26d7d5bfc6b349940c5dfa6c262b2ff59539005c0",
+  "notes": "Streams say whether this TV can play them"
 }

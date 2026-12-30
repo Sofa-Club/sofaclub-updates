@@ -1,7 +1,7 @@
 {
-  "version": "0.7.35",
+  "version": "0.7.36",
   "minShell": 6,
-  "notes": "Admin page: put a timer on a friend's account, or remove the account",
-  "files": { "index.html": "15f26b666777df6cb6af24a8154f66277973e3007fe58680a57404df401d21a2", "player-server.js": "b0af6c3a347bcfea04bcfd1cc201d57f72d338f4b8fe222a2b2c7546075a0b8a", "downloads.js": "e622a45f1c8aaff452e97c5a7efd189d26ee047bdbbee56aced807c75a87f932", "cast.js": "902b7a45e706d800e5388fd4117601be78d658e1300d028a7ee06c928d97a8fa", "ass-font.woff2": "886929903707c5bb28b07cd2eed69921b3d5ef5c49c73a0dd1e187ebf6546a4c", "ass-libass.js": "2f509ee27ce74ffcafe3953f2ad08dbf65097cea3319b694050ec0f2d1b984f6", "ass-libass.wasm": "bfffdc6453c95f4f1b388a2b0f1975e007bbdd74c94f9da4326990275afd1f58", "ass-page.js": "e1352654dde2c7f34b6bab58a4b711dd2481b525a0cec17cb5f4fff10f1cab99", "ass-worker.js": "32cf7abe79a441cffaaec15dc39cae489cecae722d7fb8595f79bbaf5b9a7ff3", "mobile.css": "63bb6525f9d879958a87b87779449fb9cfd657d40048b87ba952afe10fe03471" },
+  "notes": "Suggest a feature: tell us what Sofa Club should do next, in Settings or on the Board",
+  "files": { "index.html": "d5bf423c2021f3b85785b84adaede6316e0d64a51eec84bd330aecca7948e489", "player-server.js": "b0af6c3a347bcfea04bcfd1cc201d57f72d338f4b8fe222a2b2c7546075a0b8a", "downloads.js": "e622a45f1c8aaff452e97c5a7efd189d26ee047bdbbee56aced807c75a87f932", "cast.js": "902b7a45e706d800e5388fd4117601be78d658e1300d028a7ee06c928d97a8fa", "ass-font.woff2": "886929903707c5bb28b07cd2eed69921b3d5ef5c49c73a0dd1e187ebf6546a4c", "ass-libass.js": "2f509ee27ce74ffcafe3953f2ad08dbf65097cea3319b694050ec0f2d1b984f6", "ass-libass.wasm": "bfffdc6453c95f4f1b388a2b0f1975e007bbdd74c94f9da4326990275afd1f58", "ass-page.js": "e1352654dde2c7f34b6bab58a4b711dd2481b525a0cec17cb5f4fff10f1cab99", "ass-worker.js": "32cf7abe79a441cffaaec15dc39cae489cecae722d7fb8595f79bbaf5b9a7ff3", "mobile.css": "63bb6525f9d879958a87b87779449fb9cfd657d40048b87ba952afe10fe03471" },
   "downloadUrl": "https://sofaclub.pages.dev/"
 }

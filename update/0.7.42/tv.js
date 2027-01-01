@@ -328,6 +328,7 @@
       audioLang: audioPicks()[audioKey(meta.id)] || LS.get(isAnimeMeta(meta) ? "audioLangAnime" : "audioLang", null) || "",      // Settings › Viewing
       next: nextEp ? `S${nextEp.season}E${nextEp.episode ?? nextEp.number} · ${nextEp.name || nextEp.title || "Next episode"}` : null,
       introEnd: isEpisode ? Math.max(0, LS.raw.get("intro_" + meta.id, 0)) : 0,
+      skipMode: isEpisode ? skipMode(meta.id) : undefined,                      // Options in the player can change it (app 1.10+)
       external: LS.get("tvPlayer", "builtin") === "external", videoId
     }));
     const mine = cur;
@@ -349,6 +350,7 @@
   window.__tvIntro = function(sec){ const c = current(); if (c) learnIntro(c.meta.id, sec); };
   // The player says how long the episode is, and gets back where its intro and credits are and what to skip by itself (app 1.10+)
   window.TF_AUTOSKIP = () => !!TV.skips && LS.get("tvPlayer", "builtin") !== "external";
+  window.__tvSkipMode = m => { const c = current(); if (c) setSkipMode(c.meta.id, m); };
   window.__tvLength = async function(sec){
     const c = current(); if (!c || c.type !== "series" || !TV.skips) return;
     const k = await findSkips(c.videoId, null, {meta:c.meta, type:c.type, duration:sec}).catch(() => null);

@@ -2,6 +2,6 @@
   "versionCode": 10,
   "versionName": "1.8",
   "apk": "android/SofaClub-android-1.8.apk",
-  "sha256": "6b10a11d44c7ab32ad929af704ce4502b518b674376ba7a1c380d45651d81615",
+  "sha256": "e92d94a03ff5449a46207bcc63abcfd4b2ab2ff7907e7e61337b69137f0f6676",
   "notes": "Skips intros and credits by itself: you're asked once for each show"
 }

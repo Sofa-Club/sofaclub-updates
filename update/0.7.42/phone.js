@@ -102,7 +102,8 @@
       autoplay: LS.get("autoplay", true),
       next: nextEp ? `S${nextEp.season}E${nextEp.episode ?? nextEp.number} · ${nextEp.name || nextEp.title || "Next episode"}` : null,
       poster: safeUrl(meta.poster) || "",             // shown on the TV and the lock screen when casting
-      introEnd: isEpisode ? Math.max(0, LS.raw.get("intro_" + meta.id, 0)) : 0, videoId
+      introEnd: isEpisode ? Math.max(0, LS.raw.get("intro_" + meta.id, 0)) : 0, videoId,
+      skipMode: isEpisode ? skipMode(meta.id) : undefined              // the player's settings can change it (app 1.8+)
     }));
     const mine = cur;
     if (!ext) whoNative(mine, () => cur === mine, d => N.player("who", d));      // the cast, for when it's paused (app 1.3+)
@@ -126,6 +127,7 @@
   };
   window.__phIntro = sec => { const c = current(); if (c) learnIntro(c.meta.id, sec); };
   // The player says how long the episode is, and gets back where its intro and credits are and what to skip by itself (app 1.8+)
+  window.__phSkipMode = m => { const c = current(); if (c) setSkipMode(c.meta.id, m); };
   window.__phLength = async sec => {
     const c = current(); if (!c || c.type !== "series") return;
     const k = await findSkips(c.videoId, null, {meta: c.meta, type: c.type, duration: sec}).catch(() => null);

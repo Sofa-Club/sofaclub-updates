@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7",
-  "apk": "android/SofaClub-android-1.7.apk",
-  "sha256": "79d747fc0bea3b1bfbb96fe6598949fcc53438bdee023900fb3bd840a2ad0c20",
-  "notes": "Streams say whether this phone can play them"
+  "versionCode": 10,
+  "versionName": "1.8",
+  "apk": "android/SofaClub-android-1.8.apk",
+  "sha256": "6b10a11d44c7ab32ad929af704ce4502b518b674376ba7a1c380d45651d81615",
+  "notes": "Skips intros and credits by itself: you're asked once for each show"
 }

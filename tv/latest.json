@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apk": "tv/SofaClub-tv-1.9.apk",
-  "sha256": "050ea9aac35b0af4c1ca2ba26d7d5bfc6b349940c5dfa6c262b2ff59539005c0",
-  "notes": "Streams say whether this TV can play them"
+  "versionCode": 11,
+  "versionName": "1.10",
+  "apk": "tv/SofaClub-tv-1.10.apk",
+  "sha256": "e016f61137aa79a936293528e6e463d6408236f2d7328d948229f09317c9f295",
+  "notes": "Skips intros and credits by itself: you're asked once for each show"
 }

@@ -1,0 +1,26 @@
+/* Sofa Club TV layer, part 3: 10-foot tweaks on top of the shared UI. Themes still come from the UI's CSS variables. */
+html.tv, html.tv *{cursor:none !important; -webkit-tap-highlight-color:transparent}
+html.tv ::-webkit-scrollbar{display:none}
+html.tv *{content-visibility:visible !important; scroll-snap-type:none !important}
+html.tv nav{-webkit-app-region:none; gap:2px; padding:8px 0; overflow-y:auto}
+html.tv nav .logo{margin:4px 0 6px}
+html.tv nav button{padding:7px 0}
+
+/* clear focus everywhere */
+html.tv :focus{outline:3px solid var(--accent2); outline-offset:3px}
+html.tv input:focus, html.tv select:focus, html.tv textarea:focus{outline:3px solid var(--accent2); outline-offset:1px; border-color:var(--accent2)}
+html.tv nav button:focus{outline:none; background:var(--panel2); color:var(--text); box-shadow:inset 0 0 0 2px var(--accent2)}
+html.tv .card{transition:transform .14s ease; transform-origin:center 40%}
+html.tv .card:focus{outline:none; transform:scale(1.07); z-index:2; position:relative}
+html.tv .card:focus .poster{box-shadow:0 0 0 3px var(--accent2), 0 12px 30px rgba(0,0,0,.55)}
+html.tv .card:focus .t{color:var(--text)}
+html.tv .btn:focus, html.tv button:focus{outline-offset:2px}
+html.tv .row{padding:10px 6px 14px; margin:0 -6px; scroll-padding:0 60px}
+
+/* hint bar while a text box is selected */
+.tvhint{position:fixed; left:50%; bottom:18px; transform:translateX(-50%); z-index:300; background:rgba(10,16,24,.92); border:1px solid var(--line);
+  color:var(--text2); padding:8px 16px; border-radius:999px; font-size:13px; pointer-events:none}
+.tvhint b{color:var(--accent2)}
+
+/* things that don't apply on a TV */
+html.tv .pip-only, html.tv [data-nav="downloads"]{display:none !important}
